@@ -10,6 +10,10 @@ A small push-button piano built on a breadboard. Pressing different buttons make
 - [Playing the piano](videos/demo-playing.mp4)
 - [Another view of the build](videos/demo-overview.mp4)
 
+https://github.com/user-attachments/assets/25039885-fbaf-42f2-a384-75e46355f61d
+
+
+
 ## Main parts
 - 555 timer IC
 - Push buttons
